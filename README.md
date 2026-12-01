@@ -8,7 +8,7 @@
 
 Minecraft Java 1.21.1 · Fabric · Client-side · MIT
 
-[Install](#install) · [Screenshots](#screenshots) · [How to play](#how-to-play) · [Troubleshooting](#troubleshooting)
+[Download](https://github.com/almirarana31/ChestQuest/releases) · [Install](#install) · [Screenshots](#screenshots) · [How to play](#how-to-play) · [Troubleshooting](#troubleshooting)
 
 </div>
 
